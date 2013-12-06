@@ -1,1 +1,2 @@
-Welcome to the pithos wiki!
+- [[Preferences]]
+- [[Plugins]]
