@@ -33,7 +33,8 @@ sudo yum install python3-setuptools python3-dbus python3-gobject python3-pylast 
 Installing
 ==========
 
-By default pithos installs into */usr*. Custom prefixes require modifications.
+By default pithos installs into */usr*. Custom prefixes require modifications.  
+**Note**: Remove any copies installed by a package manager before installing from source.
 
 ```sh
 sudo ./setup.py install
