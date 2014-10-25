@@ -28,10 +28,19 @@ sudo apt-get install python3-setuptools python3-dbus python3-pylast python3-gi p
 Fedora
 ------
 
+First you must add the [RPMFusion free repository](http://rpmfusion.org/Configuration).
+
 ```sh
-sudo yum install python3-setuptools python3-dbus python3-gobject python3-pylast \
-  gstreamer1 gstreamer1-plugins-good gstreamer1-plugins-bad gtk3 \
+sudo yum install python3-setuptools python3-dbus python3-gobject \
+  gstreamer1-plugins-good gstreamer1-plugins-bad-freeworld gtk3 \
   libnotify keybinder3 # These two are optional
+```
+
+Finally python3-pylast is not packaged in Fedora so you must manually install it.
+
+```sh
+sudo yum install python3-pip
+pip3 install pylast --user
 ```
 
 Installing
