@@ -1,3 +1,1 @@
-- [[Preferences]]
-- [[Plugins]]
-- [[DBus Interfaces]]
+See pages --->
