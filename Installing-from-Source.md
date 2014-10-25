@@ -39,7 +39,7 @@ Finally python3-pylast is not packaged in Fedora so you must manually install it
 
 ```sh
 sudo yum install python3-pip
-pip3 install pylast --user
+python3-pip install pylast --user
 ```
 
 Installing
