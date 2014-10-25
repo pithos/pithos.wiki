@@ -13,8 +13,7 @@ tar -xf master.tar.gz
 Getting Dependencies
 ====================
 
-Package names vary by distro and Debian specifically breaks projects down into
-multiple packages and often renames them.
+Package names vary by distro. If a distro is not listed here the package names for Fedora *usually* match up with upstream names.
 
 Debian (Ubuntu)
 ---------------
