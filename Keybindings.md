@@ -6,6 +6,7 @@ Keybinding      | Action
 ----------------|--------
 Space           | Play/Pause
 Enter           | Play Selected
+up/down         | Change selection
 \<Primary>i     | Open song info
 \<Primary>up    | Volume up
 \<Primary>down  | Volume down
