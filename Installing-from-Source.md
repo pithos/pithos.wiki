@@ -53,6 +53,12 @@ zypper install python3-gobject python3-setuptools dbus-1-python \
   typelib(Notify) typelib(Keybinder) typelib(AppIndicator3) python3-pylast
   # Last line is optional
 ```
+
+Archlinux
+---------
+
+See the aur package [pithos-git](https://aur.archlinux.org/packages/pithos-git/).
+
 Installing
 ==========
 
