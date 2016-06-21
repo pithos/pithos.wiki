@@ -1,4 +1,4 @@
-# Installing with flatpak
+# Installing
 
 ```sh
 flatpak --user remote-add --no-gpg-verify tingping https://dl.tingping.se/flatpak/ 
@@ -9,7 +9,16 @@ flatpak run io.github.Pithos
 flatpak --user update io.github.Pithos
 ```
 
-# Building with flatpak
+## Known issues
+
+- MPRIS icons do not show. As of 67d7a126 we put them in a tmp dir, so we need that to be outside of the sandbox and probably in its own subdir so we limit access to tmp.
+- AppIndicator support. Should be trivial just need to add the proper dbus interfaces and tested.
+- Doesn't use system theme. See flatpak/flatpak#114
+- Path to tls certs is hardcoded, possibly an issue on some distros?
+- lastfm plugin does not have dependencies. Builder seems pretty inflexible for non autotools projects. See flatpak/flatpak#134
+- faad module installs static library, just need do apply [a patch](https://git.archlinux.org/svntogit/packages.git/plain/trunk/faad2-2.7-libmp4ff-shared-lib.patch?h=packages/faad2).
+ 
+# Building
 
 Save this json file:
 
