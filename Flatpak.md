@@ -82,7 +82,6 @@ Save this json file:
     },
     {
       "name": "gstreamer-plugins-bad",
-      "disabled": false,
       "config-opts": [
         "--disable-gtk-doc", "--disable-introspection", "--disable-examples",
         "--disable-bz2", "--disable-curl", "--disable-dash", "--disable-webp",
@@ -122,8 +121,7 @@ Save this json file:
       "name": "pithos",
       "sources": [{
         "type": "git",
-        "url": "https://github.com/JasonLG1979/pithos.git",
-        "branch": "additionalAudioUrls"
+        "url": "https://github.com/pithos/pithos.git"
       }],
       "modules": [
         {
