@@ -11,7 +11,7 @@ flatpak --user update io.github.Pithos
 
 ## Known issues
 
-- MPRIS icons do not show. As of 67d7a126 we put them in a tmp dir, so we need that to be outside of the sandbox and probably in its own subdir so we limit access to tmp.
+- MPRIS icons do not show. As of [67d7a126](https://github.com/pithos/pithos/commit/67d7a1261a597868a5f3d73d55e0cbb24c04122f) we put them in a tmp dir, so we need that to be outside of the sandbox and probably in its own subdir so we limit access to tmp.
 - AppIndicator support. Should be trivial just need to add the proper dbus interfaces and tested.
 - Doesn't use system theme. See [flatpak/flatpak#114](https://github.com/flatpak/flatpak/issues/114)
 - Path to tls certs is hardcoded, possibly an issue on some distros?
