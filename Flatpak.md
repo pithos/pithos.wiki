@@ -3,6 +3,8 @@
 ```sh
 flatpak --user remote-add --no-gpg-verify tingping https://dl.tingping.se/flatpak/ 
 flatpak --user install tingping io.github.Pithos
+# The application should show up in your launcher, but you can also run:
+flatpak run io.github.Pithos
 ```
 
 # Building with flatpak
