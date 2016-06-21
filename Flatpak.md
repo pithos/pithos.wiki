@@ -1,6 +1,9 @@
 # Installing with flatpak
 
-TODO
+```sh
+flatpak --user remote-add --no-gpg-verify tingping https://dl.tingping.se/flatpak/ 
+flatpak --user install tingping io.github.Pithos
+```
 
 # Building with flatpak
 
