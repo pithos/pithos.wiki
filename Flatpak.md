@@ -20,7 +20,8 @@ flatpak --user update io.github.Pithos
 # Building
 
 ```sh
-git clone https://gist.github.com/7ad5dd5707fec8c166ff6cb0483a1ee7.git pithos-flatpak && cd pithos-flatpak
+git clone https://gist.github.com/7ad5dd5707fec8c166ff6cb0483a1ee7.git pithos-flatpak
+cd pithos-flatpak
 flatpak-builder --repo=./repo build io.github.Pithos.json
 flatpak --user remote-add --no-gpg-verify pithos-local ./repo 
 flatpak --user install pithos-local io.github.Pithos 
