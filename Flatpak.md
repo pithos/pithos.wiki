@@ -17,6 +17,7 @@ flatpak --user update io.github.Pithos
 - Path to tls certs is hardcoded, possibly an issue on some distros?
 - lastfm plugin does not have dependencies. Builder seems pretty inflexible for non autotools projects. See [flatpak/flatpak#134](https://github.com/flatpak/flatpak/issues/134)
 - faad module installs static library, just need do apply [a patch](https://git.archlinux.org/svntogit/packages.git/plain/trunk/faad2-2.7-libmp4ff-shared-lib.patch?h=packages/faad2).
+- Cannot open URLs, Gtk needs to implement a Portal for this?
  
 # Building
 
