@@ -1,6 +1,12 @@
 # Installing
 
 ```sh
+# If this is your first time and do not have the gnome repo:
+wget https://sdk.gnome.org/keys/gnome-sdk.gpg
+flatpak --user remote-add --gpg-import=gnome-sdk.gpg gnome https://sdk.gnome.org/repo/
+flatpak install gnome org.gnome.Platform 3.20
+
+# Then add my repo and install Pithos:
 flatpak --user remote-add --no-gpg-verify tingping https://dl.tingping.se/flatpak/ 
 flatpak --user install tingping io.github.Pithos
 # The application should show up in your launcher, but you can also run:
