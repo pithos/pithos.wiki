@@ -69,6 +69,13 @@ Building
 make -s
 ```
 
+Running Locally
+===============
+
+```sh
+make run
+```
+
 Installing
 ==========
 
