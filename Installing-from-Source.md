@@ -32,17 +32,9 @@ Fedora
 First you must add the [RPMFusion free repository](http://rpmfusion.org/Configuration).
 
 ```sh
-sudo dnf install automake autoconf intltool python3-dbus python3-gobject \
+sudo dnf install automake autoconf intltool libappstream-glib-devel python3-dbus python3-gobject \
   gstreamer1-plugins-good gstreamer1-plugins-bad-freeworld gtk3 libsecret \
-  libnotify keybinder3 # These two are optional
-```
-
-Finally python3-pylast is not packaged in Fedora so you may manually install it.
-
-```sh
-sudo dnf install python3-pip
-sudo pip install --upgrade pip
-pip install pylast 
+  libnotify keybinder3 python3-pylast # These three are optional
 ```
 
 OpenSUSE
