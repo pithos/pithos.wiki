@@ -23,7 +23,7 @@ flatpak --user update io.github.Pithos
 - Doesn't use system theme. See [flatpak/flatpak#114](https://github.com/flatpak/flatpak/issues/114)
 - Path to tls certs is hardcoded, possibly an issue on some distros?
 - lastfm plugin does not have dependencies. Builder seems pretty inflexible for non autotools projects. See [flatpak/flatpak#134](https://github.com/flatpak/flatpak/issues/134)
-- Cannot open URLs. Gtk needs to implement a Portal for this.
+- ~~Cannot open URLs. Gtk needs to implement a Portal for this.~~ Fixed in Gtk 3.22
 - Proxy support needs to be tested and pacparser needs to be built.
  
 # Building
