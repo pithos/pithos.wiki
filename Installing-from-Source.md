@@ -21,7 +21,7 @@ Debian (Ubuntu)
 ```sh
 sudo apt-get install automake autoconf intltool python3-dbus python3-gi python3-gi-cairo \
   gir1.2-gstreamer-1.0 gir1.2-gst-plugins-base-1.0 gstreamer1.0-plugins-good gstreamer1.0-plugins-bad  \
-  gir1.2-secret-1 libgdk-pixbuf2.0-dev libglib2.0-dev \
+  gir1.2-secret-1 libgdk-pixbuf2.0-dev libglib2.0-dev gnome-keyring \
   python3-pylast gir1.2-appindicator3-0.1 gir1.2-notify-0.7 gir1.2-keybinder-3.0 gnome-icon-theme-symbolic libxml2-utils
   # Last line is optional
 ```
@@ -33,7 +33,7 @@ First you must add the [RPMFusion free repository](http://rpmfusion.org/Configur
 
 ```sh
 sudo dnf install automake autoconf intltool libappstream-glib-devel python3-dbus python3-gobject \
-  gstreamer1-plugins-good gstreamer1-plugins-bad-freeworld gtk3 libsecret \
+  gstreamer1-plugins-good gstreamer1-plugins-bad-freeworld gtk3 libsecret gnome-keyring \
   libnotify keybinder3 python3-pylast # These three are optional
 ```
 
