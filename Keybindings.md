@@ -1,7 +1,7 @@
 Starting with version 1.2.0 there are now keybindings for all actions in the main window:
 
 **Note:** Primary is Control on most platforms.  
-**Note:** Gtk 3.20+ provides this information by pressing *\<Primary>F1*.  
+**Note:** Gtk 3.20+ provides this information by pressing <kbd>Primary</kbd>+<kbd>F1</kbd> .  
 
 Keybinding                          | Action 
 ------------------------------------|-------------------
