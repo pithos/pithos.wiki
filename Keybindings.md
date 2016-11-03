@@ -17,3 +17,6 @@ Keybinding                          | Action
 <kbd>Primary</kbd>+<kbd>b</kbd>     | Ban song
 <kbd>Primary</kbd>+<kbd>t</kbd>     | Tired song
 <kbd>Primary</kbd>+<kbd>d</kbd>     | Bookmark song
+<kbd>Primary</kbd>+<kbd>s</kbd>     | Open stations dialog
+<kbd>Primary</kbd>+<kbd>p</kbd>     | Open preferences dialog
+
