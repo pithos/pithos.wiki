@@ -21,6 +21,4 @@ flatpak --user update io.github.Pithos
 - AppIndicator support. See [pithos/pithos#300](https://github.com/pithos/pithos/issues/300)
 - MediaKeys on non-Gnome. See [pithos/pithos#299](https://github.com/pithos/pithos/issues/299)
 - Doesn't use system theme. See [flatpak/flatpak#114](https://github.com/flatpak/flatpak/issues/114)
-- lastfm plugin does not have dependencies. (Easy Fix, TODO)
-- ~~Cannot open URLs. Gtk needs to implement a Portal for this.~~ Fixed in Gtk 3.22
 - Proxy support needs to be tested and pacparser needs to be built.
