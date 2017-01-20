@@ -1,11 +1,7 @@
 # Installing
 
 ```sh
-# If this is your first time and do not have the gnome repo:
-flatpak --user remote-add gnome https://sdk.gnome.org/gnome.flatpakrepo
-
-flatpak --user remote-add tingping https://dl.tingping.se/flatpak/tingping.flatpakrepo
-flatpak --user install tingping io.github.Pithos
+flatpak install --from https://dl.tingping.se/flatpak/pithos.flatpakref
 
 # You can then run it from the CLI:
 flatpak run io.github.Pithos
