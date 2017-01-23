@@ -43,7 +43,7 @@ OpenSUSE
 ```sh
 zypper install python3-gobject \
   'typelib(GObject)' 'typelib(GLib)' 'typelib(Gtk)' 'typelib(Gdk)' 'typelib(Pango)' 'typelib(GdkPixbuf)' \
-  'typelib(Gst)' typelib(GstPbutils)' 'typelib(Secret)' gstreamer-plugins-bad gstreamer-plugins-good \
+  'typelib(Gst)' 'typelib(GstPbutils)' 'typelib(Secret)' gstreamer-plugins-bad gstreamer-plugins-good \
   'typelib(Keybinder)' 'typelib(AppIndicator3)'  python3-pylast
   # Last line is optional
 ```
