@@ -3,7 +3,7 @@ Pithos offers useful Command Line Arguments for the purpose of debugging. Pithos
 Command Line Arguments
 -----------
 
-```--verbose``` Show info level and higher logging messages. (the default level of the Journald Logging plugin)
+```--verbose``` Show info level and higher logging messages.
 
 ```--debug``` Show all logging messages.
 
