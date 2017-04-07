@@ -11,4 +11,4 @@ Command Line Arguments
 
 ```--version``` Show the Pithos version number.
 
-```--last-logs``` Show the logs for Pithos since the last reboot as reported by the Journald Logging plugin.
+```--last-logs``` Show the logs for Pithos since the last reboot.
