@@ -12,6 +12,7 @@ tar -xf master.tar.gz
 
 Getting Dependencies
 ====================
+Pithos requires at least Gtk 3.18 + GLib 2.46.
 
 Package names vary by distro. If a distro is not listed here the package names for Fedora *usually* match up with upstream names.
 
