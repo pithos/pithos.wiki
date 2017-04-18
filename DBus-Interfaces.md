@@ -8,8 +8,6 @@ Interface: ```org.mpris.MediaPlayer2.pithos```
 
 Official spec: http://specifications.freedesktop.org/mpris-spec/latest/
 
-I suggest the [pympris](https://github.com/wistful/pympris) module for easily using mpris: http://pympris.readthedocs.org/
-
 ## Pithos Specific MPRIS Extension ExtensionPithosRatings
 
 Interface: ```org.mpris.MediaPlayer2.ExtensionPithosRatings```
