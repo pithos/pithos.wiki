@@ -7,7 +7,7 @@ Pithos has several Plugins that can be used to enable the following optional fea
 - Desktop Notifications
 - Screensaver Pause
 
-<i>Please note that some plugin depend on external dependencies to function.</i> 
+<i>Please note that some plugin require on external dependencies to function.</i> 
 
 ## Journald Logging
 - <b>Dependencies:</b> systemd and the systemd python bindings.
