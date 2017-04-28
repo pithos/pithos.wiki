@@ -6,4 +6,6 @@ Otherwise when reporting issues please include the following information:
 - Your Distro and Distro version
 - Any pertinent information, logs or error tracebacks.    
 
+See [Command-Line-Arguments](https://github.com/pithos/pithos/wiki/Command-Line-Arguments) for help with debugging Pithos.
+
 Be prepared to compile Pithos from the master git branch to see if your issue has been resolved.
