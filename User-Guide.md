@@ -9,7 +9,7 @@ Pithos stores your Pandora password securely with [libsecret](https://wiki.gnome
 If you choose not to unlock your login keyring at that time Pithos will not have access to your stored password, will not be able to securely store your password and will proceed as though there is no password and will prompt you to re-sign into your account. Any passwords entered after which will not survive past that session.
 
 
-The 1st time you run Pithos, or if you choose not to unlock your login keyring as explained above, the Preferences Dialog will open at which point you can enter the email account you used to sign up for your account and your password. You can also set the audio quality, proxies, or login with your Pandora One/Plus account and after you login enable or disable the Explicit Content Filter from this dialog. If you don't have a Pandora account you can click the "Create an account at pandora.com" link in the Dialog to open pandora.com in you default browser and create an account. And then use your newly created account to login. 
+The 1st time you run Pithos, or if you choose not to unlock your login keyring as explained above, the Preferences Dialog will open at which point you can enter the email account you used to sign up for your account and your password. You can also set the audio quality, proxies, or login with your Pandora One/Plus account and after you login enable or disable the Explicit Content Filter from this dialog. If you don't have a Pandora account you can click the "Create an account at pandora.com" link in the dialog to open pandora.com in your default browser and create an account. And then use your newly created account to login. 
 
 ![login](https://github.com/pithos/pithos.github.io/blob/master/img/login.png)
 
