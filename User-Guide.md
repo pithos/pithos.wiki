@@ -53,7 +53,7 @@ You can change the name of any station except the QuickMix or Thumbprint Radio s
 
 ## Creating Stations
 
-Stations in Pandora start as based on a "seed". A seed is an artist, song or genre. Pandora does not allow more than one station with the same seed. So you can't have for example have two stations based on the same artist. That being said, you can create a new station in two ways.
+Stations in Pandora start as based on a "seed" or "seeds". A seed is an artist, song or genre. Pandora does not allow more than one station with the same seed although a single station may have multiple seeds. So you can't have for example have two stations based on the same artist. That being said, you can create a new station in two ways.
 
 You can either search for an artist, song or genre in the Station Search Dialog.
 
