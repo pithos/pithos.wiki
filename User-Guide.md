@@ -2,7 +2,7 @@ Pithos is a native Pandora Radio client for Linux. With Pithos you can do most o
 
 ## Logging into your account
 
-Pithos stores your Pandora password securely in your login keyring. If you set your account to auto login and you start Pithos without otherwise unlocking your login keyring. You will see this or a similar dialog.
+Pithos stores your Pandora password securely in your login keyring. If you set your account to auto login and you start Pithos without otherwise unlocking your login keyring you will see this or a similar dialog.
 
 ![unlock_keyring](https://github.com/pithos/pithos.github.io/blob/master/img/unlock_keyring.png) 
 
