@@ -34,7 +34,7 @@ First you must add the [RPMFusion free repository](http://rpmfusion.org/Configur
 
 ```sh
 sudo dnf install meson libappstream-glib-devel python3-gobject \
-  gstreamer1-plugins-good gstreamer1-plugins-bad-freeworld gtk3 libsecret gnome-keyring \
+  gstreamer1-libav gtk3 libsecret gnome-keyring \
   keybinder3 python3-pylast # These two are optional
 ```
 
