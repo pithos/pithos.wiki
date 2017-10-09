@@ -11,7 +11,7 @@ flatpak install --from https://dl.tingping.se/flatpak/pithos.flatpakref
 # You can then run it from the CLI:
 flatpak run io.github.Pithos
 # Update it with:
-flatpak --user update io.github.Pithos
+flatpak update io.github.Pithos
 
 # Or you can run it graphically through your normal launcher (First use requires restart)
 # and you can update it through Gnome Software.
