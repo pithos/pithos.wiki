@@ -6,6 +6,9 @@ Pithos has several Plugins that can be used to enable the following optional fea
 - Tray/indicator icon
 - Desktop Notifications
 - Screensaver Pause
+- 10 Band Equalizer
+- Auto Volume Normalization
+- Inhibit Screensaver 
 
 <i>Please note that some plugin require external dependencies to function.</i> 
 
@@ -53,6 +56,24 @@ Native desktop notifications with player controls on notification systems that s
 
 Pauses playback when the screensaver is enabled and resumes it when the screensaver is disabled.
 
+ ## 10 Band Equalizer
+- <b>Dependencies:</b> None.
+- <b>Default:</b> disbled.
+
+A 10 band graphic audio equalizer.
+
+ ## Auto Volume Normalization
+- <b>Dependencies:</b> None.
+- <b>Default:</b> disbled.
+
+ReplayGain like volume normalization that evens out the apparent volume between songs.
+
+ ## Inhibit Screensaver
+- <b>Dependencies:</b> None.
+- <b>Default:</b> disbled.
+
+Inhibits the session from going idle while Pithos is playing.
+
 ## For developers 
 TODO: Plugin API
 
@@ -67,10 +88,10 @@ class MyPlugin(PithosPlugin):
     description = 'Does things'
 
     def on_prepare(self):
-        if not test_some_functionality():
-            # If this returns an error string on_enable()
-            # is never called.
-            return 'Functionality not found'
+        if test_some_functionality():
+            self.prepare_complete()
+        else:
+            self.prepare_complete(error='Functionality not found')
 
     def on_enable(self):
         print('loaded')
