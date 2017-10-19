@@ -6,7 +6,7 @@ The latest source can be downloaded by either git or by downloading an archive:
 ```sh
 git clone https://github.com/pithos/pithos.git
 # Or
-curl -O https://github.com/pithos/pithos/archive/master.tar.gz
+wget https://github.com/pithos/pithos/archive/master.tar.gz
 tar -xf master.tar.gz
 ```
 
