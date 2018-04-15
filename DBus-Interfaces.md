@@ -1,4 +1,4 @@
-Pithos implements the complete MPRIS version 2.2 specification. Providing the Player, TrackList and Playlists interfaces.
+Pithos implements the complete MPRIS version 2.2 specification. Providing the Player, TrackList and Playlists interfaces. It is an optional plugin that can be toggled in Preferences.
 
 In addition Pithos also offers a Pithos specific ExtensionPithosRatings interface that can be used to Love, Ban, UnRate and set Tired songs. The ExtensionPithosRatings interface is closely tied to the TrackList interface. Any song present in the TrackList interface can be rated by passing the song's mpris:trackid obtained from the song's metadata to the desired rating method. The current song's mpris:trackid can also be obtained from the Player interface. For convenience the ExtensionPithosRatings interface has a HasPithosExtension property that will always return True. Clients can use this property to make sure the interface actually exists, as older versions of Pithos may not have this interface.
 
