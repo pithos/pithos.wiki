@@ -4,7 +4,7 @@ In addition Pithos also offers a Pithos specific ExtensionPithosRatings interfac
 
 ## Standard MPRIS
 
-Interface: ```org.mpris.MediaPlayer2.pithos```
+Interface: ```org.mpris.MediaPlayer2.io.github.Pithos```  (```org.mpris.MediaPlayer2.pithos``` pre 1.5.0)
 
 Official spec: http://specifications.freedesktop.org/mpris-spec/latest/
 
