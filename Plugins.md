@@ -75,7 +75,6 @@ ReplayGain like volume normalization that evens out the apparent volume between 
 Inhibits the session from going idle while Pithos is playing.
 
 ## For developers 
-TODO: Plugin API
 
 Plugins are very easy to write for Pithos.
 
@@ -94,6 +93,8 @@ class MyPlugin(PithosPlugin):
             self.prepare_complete(error='Functionality not found')
 
     def on_enable(self):
+        # At this point you will likely interact with self.window, which is a pithos.PithosWindow instance
+        # which contains all of the state of the application. You'll have to read the source for more details.
         print('loaded')
         
     def on_disable(self):
