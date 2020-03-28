@@ -94,7 +94,8 @@ class MyPlugin(PithosPlugin):
 
     def on_enable(self):
         # At this point you will likely interact with self.window, which is a pithos.PithosWindow instance
-        # which contains all of the state of the application. You'll have to read the source for more details.
+        # which contains all of the state of the application. Arbitrary plugin data can be stored and
+        # retrieved as a string in self.settings['data']. You'll have to read the source for more details.
         print('loaded')
         
     def on_disable(self):
