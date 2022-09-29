@@ -39,7 +39,7 @@ Pithos implements the full MPRIS version 2.2 specification it can be used to ext
 see [DBus Interfaces](https://github.com/pithos/pithos/wiki/DBus-Interfaces)
 
 ## Notification Icon
-- **Dependencies:** None, or optionally appindicator3 for appindicator support.
+- **Dependencies:** Optionally libdbusmenu-gtk3 for showing a menu.
 - **Default:** disabled.
 
 A tray icon useful for hiding Pithos and controlling it in the absence of MPRIS support.
