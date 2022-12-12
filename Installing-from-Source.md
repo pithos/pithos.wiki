@@ -54,6 +54,22 @@ Archlinux
 
 See the aur package [pithos-git](https://aur.archlinux.org/packages/pithos-git/).
 
+RHEL 7
+------
+
+First you must add the [RPMFusion free](http://rpmfusion.org/Configuration) and [EPEL](https://docs.fedoraproject.org/en-US/epel/) repositories.
+
+```sh
+sudo yum install meson libappstream-glib-devel  \
+  gstreamer1-libav gtk3 libsecret gnome-keyring \
+  cairo-devel cairo-gobject-devel gobject-introspection-devel
+
+pip3 install pygobject gobject pgi
+```
+
+NOTE-3: RHEL-7 users will need to manually fetch and install a [supported Python3](https://devguide.python.org/versions/#supported-versions) version. Tested with python3.7.15 on RHEL 7.9, which I installed using [scottsideleau/get-python-src](https://github.com/scottsideleau/get-python-src), but there are many alternatives.
+
+
 Building
 ========
 
