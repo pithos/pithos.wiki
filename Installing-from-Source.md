@@ -67,7 +67,7 @@ sudo yum install meson libappstream-glib-devel  \
 pip3 install pygobject gobject pgi
 ```
 
-NOTE-3: RHEL-7 users will need to manually fetch and install a [supported Python3](https://devguide.python.org/versions/#supported-versions) version. Tested with python3.7.15 on RHEL 7.9, which I installed using [scottsideleau/get-python-src](https://github.com/scottsideleau/get-python-src), but there are many alternatives.
+NOTE: RHEL 7 users will need to manually fetch and install a [supported Python 3](https://devguide.python.org/versions/#supported-versions) version. Tested with python 3.7.15 on RHEL 7.9, which I installed using [scottsideleau/get-python-src](https://github.com/scottsideleau/get-python-src), but there are many alternatives.
 
 
 Building
